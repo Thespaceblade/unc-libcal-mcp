@@ -1,8 +1,12 @@
-# UNC LibCal MCP
+<h1 align="center">UNC LibCal MCP</h1>
 
-MCP server for booking [UNC Davis Library](https://calendar.lib.unc.edu) study spaces from Claude, Cursor, Codex, or any MCP client.
+<p align="center">Book a Davis Library study space by asking.</p>
 
-Built for UNC students, faculty, and staff with a valid **Onyen**. Not affiliated with or endorsed by UNC Libraries.
+<img src=".github/images/banner.png" width="100%" alt="UNC LibCal MCP">
+
+An MCP server for booking [UNC Davis Library](https://calendar.lib.unc.edu) study spaces from Claude, Cursor, Codex or any MCP client.
+
+Built for UNC students, faculty and staff with a valid **Onyen**. Not affiliated with or endorsed by UNC Libraries.
 
 ## What it does
 
